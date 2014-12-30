@@ -10,7 +10,6 @@ Also inspired by the amazing approach to chording of the [EkaTetra EkaPad](http:
 
 * _...would a reader be ready to contribute or comment on what I'm trying to accomplish here, that would be really reassuring when you see how little the web has to report about chording and how I could not find a single forum on the subject..._
 
-This a simple capture of a first attempt at creating some helpful documentation that adds nothing more to tabspace2.1, than another way to look at it:
-[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/TabSpace_Sheet.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/TabSpace_Sheet.png) _...just a photoshop draft..._
+# [Color coded Chords Sheet](https://github.com/cswetenham/tabspace2.1/wiki/Color-coded-Chords-Sheet)
 
 Welcome to the tabspace2.1 wiki!
