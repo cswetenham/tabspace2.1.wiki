@@ -3,7 +3,9 @@ Based on [cswetenham tabspace2.1](https://github.com/cswetenham/tabspace2.1) ver
 
 Also inspired by the amazing approach to chording of the [EkaTetra EkaPad](http://ekatetra.enetpress.com/) team.
 
-# [1. Color coded Chords Sheet](https://github.com/cswetenham/tabspace2.1/wiki/Color-coded-Chords-Sheet)
+# [1. Brandon Craig Rhodes Documents](https://github.com/cswetenham/tabspace2.1/wiki/Brandon-Craig-Rhodes-Documents)
+
+# [2. Color coded Chords Sheet](https://github.com/cswetenham/tabspace2.1/wiki/Color-coded-Chords-Sheet)
 
 * _...coming soon, a list of all the online related documentation._
 
