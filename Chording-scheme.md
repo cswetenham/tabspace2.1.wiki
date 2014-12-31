@@ -2,7 +2,7 @@
 
 Learning a chording scheme is not an easy task.
 It takes time.
-Every single confusing gesture, one that comes after some hesitation, has a good chance to keep in the way for a lon time.
+Every single confusing gesture, one that comes after some hesitation, has a good chance to keep in the way for a long time.
 Having to change some core principle during the learning process would certainly bring confusion.
 
 This is why we should think twice before choosing what to store in our  muscle memory. If learning is cool, re-learning, not so much.
