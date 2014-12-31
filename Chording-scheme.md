@@ -1,3 +1,5 @@
+[<<< Home](https://github.com/cswetenham/tabspace2.1/wiki)
+
 Learning a chording scheme is not an easy task.
 It takes time.
 Every single confusing gesture, one that comes after some hesitation, has a good chance to keep in the way for a lon time.
