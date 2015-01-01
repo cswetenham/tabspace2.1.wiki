@@ -1,13 +1,13 @@
 
-[Settling for the best chording scheme](https://github.com/cswetenham/tabspace2.1/wiki/Chording-scheme)
+[Settling for the best chording scheme](https://github.com/cswetenham/tabspace2.1/wiki/1-Chording-scheme)
 
 [Mapping Layout](https://github.com/cswetenham/tabspace2.1/wiki/2-Mapping-Layout)
-* Mapping patterns
+* [Mapping patterns](https://github.com/cswetenham/tabspace2.1/wiki/2.1-Mapping-Patterns)
 
 [Documents](https://github.com/cswetenham/tabspace2.1/wiki/3-Documents)
-* Mapping
-* Guide
-* Cheat Sheet
+* [Guide](https://github.com/cswetenham/tabspace2.1/wiki/3.1-TabSpace-Guide)
+* [Mapping](https://github.com/cswetenham/tabspace2.1/wiki/3.2-Tabspace-Mapping)
+* [Cheat Sheet](https://github.com/cswetenham/tabspace2.1/wiki/3.3-Tabspace-Cheat-Sheet)
 
 _References:_
 
