@@ -1,4 +1,4 @@
-[<<< Brandon Craig Rhodes Documents](https://github.com/cswetenham/tabspace2.1/wiki/Brandon-Craig-Rhodes-Documents)
+[<<< Documents](https://github.com/cswetenham/tabspace2.1/wiki/Documents)
 
 ![Tabspace Guide - Page 1](http://ivanw.pagesperso-orange.fr/TWIDDLER/Tabspace Guide - Page 1.png)
 ![Tabspace Guide - Page 2](http://ivanw.pagesperso-orange.fr/TWIDDLER/Tabspace Guide - Page 2.png)
