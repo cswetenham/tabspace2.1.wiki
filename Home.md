@@ -1,10 +1,10 @@
 
-[o Settling for the best chording scheme](https://github.com/cswetenham/tabspace2.1/wiki/Chording-scheme)
+[Settling for the best chording scheme](https://github.com/cswetenham/tabspace2.1/wiki/Chording-scheme)
 
-[o Mapping Layout](https://github.com/cswetenham/tabspace2.1/wiki/Mapping-Layout)
+[Mapping Layout](https://github.com/cswetenham/tabspace2.1/wiki/Mapping-Layout)
 * Mapping patterns
 
-[o Brandon Craig Rhodes Documents](https://github.com/cswetenham/tabspace2.1/wiki/Documents)
+[Documents](https://github.com/cswetenham/tabspace2.1/wiki/Documents)
 * Mapping
 * Guide
 * Cheat Sheet
