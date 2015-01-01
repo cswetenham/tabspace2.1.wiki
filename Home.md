@@ -6,6 +6,9 @@
 * Mapping list
 
 [o Brandon Craig Rhodes Documents](https://github.com/cswetenham/tabspace2.1/wiki/Brandon-Craig-Rhodes-Documents)
+* Mapping
+* Guide
+* Cheat Sheet
 
 _References:_
 
