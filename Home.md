@@ -1,7 +1,7 @@
 
 [o Settling for the best chording scheme](https://github.com/cswetenham/tabspace2.1/wiki/Chording-scheme)
 
-[o Color coded Chords Sheet](https://github.com/cswetenham/tabspace2.1/wiki/Color-coded-Chords-Sheet)
+[o Mapping Layout](https://github.com/cswetenham/tabspace2.1/wiki/Mapping-Layout)
 
 [o Brandon Craig Rhodes Documents](https://github.com/cswetenham/tabspace2.1/wiki/Brandon-Craig-Rhodes-Documents)
 
