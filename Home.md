@@ -3,8 +3,8 @@
 
 [Mapping Layout](https://github.com/cswetenham/tabspace2.1/wiki/2-Mapping-Layout)
 * [Mapping patterns](https://github.com/cswetenham/tabspace2.1/wiki/2.1-Mapping-Patterns)
-* [Cheat Sheet](https://github.com/cswetenham/tabspace2.1/wiki/2.2-Cheat-Sheet)
-* [Mapping categories](https://github.com/cswetenham/tabspace2.1/wiki/2.3-Mapping-Categories)
+* [Mapping categories](https://github.com/cswetenham/tabspace2.1/wiki/2.2-Mapping-Categories)
+* [Cheat Sheet](https://github.com/cswetenham/tabspace2.1/wiki/2.3-Cheat-Sheet)
 
 [Documents](https://github.com/cswetenham/tabspace2.1/wiki/3-Documents)
 * [Guide](https://github.com/cswetenham/tabspace2.1/wiki/3.1-TabSpace-Guide)
