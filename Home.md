@@ -9,7 +9,7 @@
 [Documents](https://github.com/cswetenham/tabspace2.1/wiki/3-Documents)
 * [Guide](https://github.com/cswetenham/tabspace2.1/wiki/3.1-TabSpace-Guide)
 * [Mapping](https://github.com/cswetenham/tabspace2.1/wiki/3.2-Tabspace-Mapping)
-* [Cheat Sheet](https://github.com/cswetenham/tabspace2.1/wiki/3.3-Tabspace-Cheat-Sheet)
+* [Reference Sheet](https://github.com/cswetenham/tabspace2.1/wiki/3.3-Tabspace-Reference-Sheet)
 
 _References:_
 
