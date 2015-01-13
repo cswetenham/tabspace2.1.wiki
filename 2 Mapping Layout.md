@@ -6,5 +6,10 @@
 
 * [Cheat Sheet](https://github.com/cswetenham/tabspace2.1/wiki/2.3-Cheat-Sheet)
 
-This a simple capture of a first attempt at creating some helpful documentation that adds nothing more to tabspace2.1, than another way to look at it:
-[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Color-Coded Chords Sheet.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Color-Coded Chords Sheet.png)
+_Compare those 2 layouts via browser-tab-switching (Ctrl 1..9 in Chrome)_
+
+[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-TabSpace_150113.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-TabSpace_150113.png)
+
+A drift towards MessagEase as an approach to a single layout spatial mnemonics :
+
+[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-MessagEase_150113.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-MessagEase_150113.png)
