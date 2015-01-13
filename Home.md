@@ -1,3 +1,5 @@
+##### Wiki moved to the dedicated project page [Twiddler3-Layout](https://github.com/ivanwfr/Twiddler3-Layout/wiki)
+
 
 [Settling for the best chording scheme](https://github.com/cswetenham/tabspace2.1/wiki/1-Chording-scheme)
 
